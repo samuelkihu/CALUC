@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+    }
+
+    input {
+        margin: 10px;
+        padding: 10px;
+        font-size: 16px;
+    }
+
+    button {
+        margin: 5px;
+        padding: 10px;
+        font-size: 16px;
+        border-radius: 3px;
+        border: none;
+        background-color: #4CAF50;
+        color: white;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: #466847;
+    }
+
+    .raw1,
+    .raw2,
+    .raw3,
+    .raw4 {
+        margin: 10px;
+    }
+</style>
+
+<body>
+    <input type="text" id="numb">
+    <button onclick=" clearInput()">Clear</button>
+
+    <p id="result"></p>
+    <div class="raw1">
+        <button onclick="one(1)">1</button>
+        <button onclick="one(2)">2</button>
+        <button onclick="one(3)">3</button>
+        <button onclick="one(4)">4</button>
+    </div>
+    <div class="raw2">
+        <button onclick="one(5)">5</button>
+        <button onclick="one(6)">6</button>
+        <button onclick="one(7)">7</button>
+        <button onclick="one(8)">8</button>
+    </div>
+    <div class="raw3">
+        <button onclick="one(9)">9</button>
+        <button onclick="one(0)">0</button>
+        <button onclick="one('.')">.</button>
+        <button onclick="one('+')">+</button>
+    </div>
+    <div class="raw4">
+        <button onclick="one('-')">-</button>
+        <button onclick="one('*')">*</button>
+        <button onclick="one('/')">/</button>
+        <button onclick="submit()">=</button>
+    </div>
+    <script src="calc">
+  
+    </script>
+</body>
+
+</html>
